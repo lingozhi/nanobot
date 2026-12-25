@@ -224,6 +224,10 @@ Nanobot sends the model ID unchanged, including its provider prefix. Use Eden AI
 
 Select **aimlapi.com** in **Settings → Models**, add your API key, and choose a chat model from its catalog. For manual configuration, use `providers.aimlapiGateway.apiKey`, set the preset's `provider` to `aimlapi_gateway`, and use the full catalog model ID, such as `openai/gpt-5` or `aimlapi/dynamic-router`. The default endpoint is `https://api.aimlapi.com/v1`; you may override `apiBase` with a compatible endpoint. An existing custom provider named `aimlapi` remains separate.
 
+### Scenepond
+
+Select **Scenepond** in **Settings → Models**, add an API key from [open.scenepond.ai/keys](https://open.scenepond.ai/keys), and choose a chat model from the catalog (such as `deepseek-flash`, `deepseek-v4-pro`, `gpt-6-luna`, or `gpt-6.1-sol`). For manual configuration, set `providers.scenepond.apiKey` and the preset's `provider` to `scenepond`. The default endpoint is `https://open.scenepond.ai/v1`; you may override `apiBase` with a compatible endpoint. Browse current models and pricing at [open.scenepond.ai/models](https://open.scenepond.ai/models).
+
 ### OpenCode Zen and Go
 
 OpenCode Zen and OpenCode Go are OpenCode-managed gateways for coding-agent models. They share `OPENCODE_API_KEY`, but use separate provider config keys and default base URLs in nanobot.

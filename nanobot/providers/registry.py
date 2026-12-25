@@ -296,6 +296,16 @@ PROVIDERS: tuple[ProviderSpec, ...] = (
         strip_model_prefixes=("aimlapi_gateway",),
         model_catalog_types=("openai/chat-completions",),
     ),
+    _openai_gateway(
+        name="scenepond",
+        keywords=("scenepond",),
+        env_key="SCENEPOND_API_KEY",
+        request_apis=("chat_completions",),
+        display_name="Scenepond",
+        detect_by_base_keyword="scenepond",
+        default_api_base="https://open.scenepond.ai/v1",
+        strip_model_prefixes=("scenepond",),
+    ),
     _OPENCODE_ZEN,
     replace(
         _OPENCODE_ZEN,

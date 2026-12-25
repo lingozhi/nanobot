@@ -219,6 +219,7 @@ const PROVIDER_BRANDS: Record<string, ProviderBrand> = {
   orcarouter: brand("orcarouter.ai", "#111827", "OR"),
   ovms: brand("openvino.ai", "#0071C5", "OV"),
   qianfan: brand("cloud.baidu.com", "#2932E1", "QF"),
+  scenepond: brand("open.scenepond.ai", "#111827", "SP"),
   searxng: {
     logoUrl: "https://raw.githubusercontent.com/searxng/searxng/master/searx/static/themes/simple/img/favicon.svg",
     logoUrls: [
